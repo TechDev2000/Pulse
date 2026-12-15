@@ -1,0 +1,6 @@
+{
+  "name": "Meridian TV",
+  "description": "Live 4K IPTV streaming platform with an interactive channel guide, Android APK downloads, and multi-device support for Amazon FireStick, Android TV, Roku, Android, and iOS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
